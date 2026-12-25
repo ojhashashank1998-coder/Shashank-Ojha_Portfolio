@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shashank Ojha — Portfolio | Operations, Support &amp; Excel Analytics</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    // Configure Tailwind with Forest Emerald custom palette and Dark Forest mode
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Plus Jakarta Sans', 'sans-serif'] },
+          colors: {
+            forest: {
+              50: '#f0fdf4',
+              100: '#dcfce7',
+              200: '#bbf7d0',
+              500: '#10b981',
+              600: '#059669',
+              700: '#047857',
+              800: '#065f46',
+              900: '#064e3b',
+              950: '#022c22',
+            },
+            cream: '#f8faf8',
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    /* Print-friendly styles for Download PDF */
+    @media print {
+      .no-print { display: none !important; }
+      body { background: #ffffff !important; color: #064e3b !important; }
+      section, article { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body class="bg-cream text-slate-900 dark:bg-forest-950 dark:text-emerald-50 font-sans antialiased transition-colors duration-200">
+
+  <!-- 1. Sticky Navbar -->
+  <header class="sticky top-0 z-50 backdrop-blur-md bg-cream/90 dark:bg-forest-950/90 border-b border-emerald-900/10 dark:border-emerald-800/40 no-print">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-2.5 font-extrabold text-lg tracking-tight text-forest-900 dark:text-emerald-100">
+        <span class="w-8 h-8 rounded-lg bg-forest-900 dark:bg-emerald-500 text-white dark:text-forest-950 flex items-center justify-center text-sm font-black">SO</span>
+        <span>Shashank Ojha</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-slate-600 dark:text-emerald-200/80">
+        <a href="#skills" class="hover:text-forest-700 dark:hover:text-emerald-400 transition">Skills</a>
+        <a href="#projects" class="hover:text-forest-700 dark:hover:text-emerald-400 transition">Projects</a>
+        <a href="#experience" class="hover:text-forest-700 dark:hover:text-emerald-400 transition">Experience</a>
+        <a href="#education" class="hover:text-forest-700 dark:hover:text-emerald-400 transition">Education</a>
+        <a href="#contact" class="hover:text-forest-700 dark:hover:text-emerald-400 transition">Contact</a>
+      </nav>
+      <div class="flex items-center gap-2.5">
+        <button id="themeToggle" aria-label="Toggle Dark Forest Mode" class="p-2 rounded-lg border border-emerald-900/15 dark:border-emerald-800 hover:bg-emerald-100/60 dark:hover:bg-forest-900 text-sm transition">
+          🌙
+        </button>
+        <button onclick="window.print()" class="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-forest-900 hover:bg-forest-800 dark:bg-emerald-500 dark:hover:bg-emerald-400 text-white dark:text-forest-950 text-sm font-bold shadow-sm transition">
+          Download PDF
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="max-w-6xl mx-auto px-4 sm:px-6 py-10 space-y-16">
+
+    <!-- 2. Bento Hero Section (12-column grid) -->
+    <section class="grid lg:grid-cols-12 gap-5">
+      <!-- Left Main Intro Card (8 cols) -->
+      <div class="lg:col-span-8 bg-white dark:bg-forest-900/60 border border-emerald-900/10 dark:border-emerald-800/60 rounded-3xl p-8 sm:p-10 shadow-sm flex flex-col justify-between space-y-6">
+        <div class="space-y-4">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-forest-50 dark:bg-forest-900 border border-forest-200 dark:border-emerald-700 text-forest-800 dark:text-emerald-300 text-xs font-bold">
+            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+            Open to Remote / WFH &amp; Lucknow / Noida Roles
+          </div>
+          <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight leading-tight text-forest-900 dark:text-white">
+            Operations, Support &amp; <span class="text-forest-600 dark:text-emerald-400">Excel Analytics</span> Specialist
+          </h1>
+          <p class="text-base sm:text-lg text-slate-600 dark:text-emerald-100/80 max-w-2xl leading-relaxed">
+            Hi, I'm Shashank Ojha. Former Subject Matter Expert (SME) at Woodrock Infotech with hands-on experience in blended voice/chat operations, advanced MS Excel reporting, and digital marketing campaigns.
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-3 pt-2 no-print">
+          <a href="#contact" class="px-6 py-3 rounded-xl bg-forest-900 hover:bg-forest-800 dark:bg-emerald-500 dark:hover:bg-emerald-400 text-white dark:text-forest-950 font-bold text-sm shadow-sm transition">
+            Hire Me / Contact
+          </a>
+          <a href="#projects" class="px-6 py-3 rounded-xl bg-forest-50 dark:bg-forest-900 border border-forest-200 dark:border-emerald-700 hover:border-forest-600 text-forest-900 dark:text-emerald-200 font-bold text-sm transition">
+            Explore Projects
+          </a>
+        </div>
+      </div>
+
+      <!-- Right Direct Details Card (4 cols, deep forest green) -->
+      <div class="lg:col-span-4 bg-forest-900 dark:bg-forest-900 text-white rounded-3xl p-8 shadow-sm flex flex-col justify-between space-y-6 border border-emerald-800">
+        <div class="space-y-4">
+          <h2 class="text-xs font-bold uppercase tracking-widest text-emerald-300">Direct Details</h2>
+          <div class="space-y-3.5 text-sm">
+            <div>
+              <p class="text-emerald-300/80 text-xs">Target Locations</p>
+              <p class="font-semibold text-white">Remote (WFH), Lucknow, Noida</p>
+            </div>
+            <div>
+              <p class="text-emerald-300/80 text-xs">Current Base</p>
+              <p class="font-semibold text-white">Pratapgarh, Uttar Pradesh</p>
+            </div>
+            <div>
+              <p class="text-emerald-300/80 text-xs">Languages</p>
+              <p class="font-semibold text-white">English &amp; Hindi</p>
+            </div>
+            <div>
+              <p class="text-emerald-300/80 text-xs">Email</p>
+              <a href="mailto:ojhashashank1998@gmail.com" class="font-semibold text-emerald-200 hover:text-white underline decoration-emerald-500/60 break-all">
+                ojhashashank1998@gmail.com
+              </a>
+            </div>
+            <div>
+              <p class="text-emerald-300/80 text-xs">Phone</p>
+              <a href="tel:+918303471084" class="font-semibold text-emerald-200 hover:text-white">
+                +91 83034 71084
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="pt-4 border-t border-emerald-800/80 flex items-center justify-between text-xs text-emerald-300">
+          <span>B.Sc. Math &amp; Physics</span>
+          <span class="font-bold text-white">Class of 2021</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Core Skills (3 equal columns — NO e-commerce) -->
+    <section id="skills" class="space-y-5">
+      <div>
+        <h2 class="text-2xl font-extrabold tracking-tight text-forest-900 dark:text-white">Core Skills</h2>
+        <p class="text-slate-500 dark:text-emerald-200/70 text-sm">Practical tools and domains I work with daily</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-5">
+        <div class="bg-white dark:bg-forest-900/50 border border-emerald-900/10 dark:border-emerald-800/60 rounded-2xl p-6 space-y-3 hover:border-forest-500 transition">
+          <span class="inline-flex w-10 h-10 rounded-xl bg-forest-50 dark:bg-forest-900 text-forest-700 dark:text-emerald-300 items-center justify-center text-lg border border-forest-200/70 dark:border-emerald-700">📊</span>
+          <h3 class="font-bold text-forest-900 dark:text-white">Data &amp; MS Excel</h3>
+          <ul class="text-sm text-slate-600 dark:text-emerald-100/80 space-y-1.5">
+            <li>• VLOOKUP &amp; XLOOKUP</li>
+            <li>• PivotTables &amp; Slicers</li>
+            <li>• Sales &amp; KPI Dashboards</li>
+            <li>• Tally Billing &amp; Invoicing</li>
+          </ul>
+        </div>
+
+        <div class="bg-white dark:bg-forest-900/50 border border-emerald-900/10 dark:border-emerald-800/60 rounded-2xl p-6 space-y-3 hover:border-forest-500 transition">
+          <span class="inline-flex w-10 h-10 rounded-xl bg-forest-50 dark:bg-forest-900 text-forest-700 dark:text-emerald-300 items-center justify-center text-lg border border-forest-200/70 dark:border-emerald-700">🎧</span>
+          <h3 class="font-bold text-forest-900 dark:text-white">Support &amp; Operations</h3>
+          <ul class="text-sm text-slate-600 dark:text-emerald-100/80 space-y-1.5">
+            <li>• Blended Voice &amp; Live Chat</li>
+            <li>• Salesforce, Workbench, Helpdesk</li>
+            <li>• Team SME &amp; Coaching</li>
+            <li>• CSAT, FRT, ART &amp; AHT Tracking</li>
+          </ul>
+        </div>
+
+        <div class="bg-white dark:bg-forest-900/50 border border-emerald-900/10 dark:border-emerald-800/60 rounded-2xl p-6 space-y-3 hover:border-forest-500 transition">
+          <span class="inline-flex w-10 h-10 rounded-xl bg-forest-50 dark:bg-forest-900 text-forest-700 dark:text-emerald-300 items-center justify-center text-lg border border-forest-200/70 dark:border-emerald-700">🎨</span>
+          <h3 class="font-bold text-forest-900 dark:text-white">Marketing &amp; Design</h3>
+          <ul class="text-sm text-slate-600 dark:text-emerald-100/80 space-y-1.5">
+            <li>• Canva (Posters, Logos, Print)</li>
+            <li>• Social Media Reels &amp; Campaigns</li>
+            <li>• Offline-to-Online Promotions</li>
+            <li>• Blender &amp; Bambu Studio</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Featured Projects (2 equal columns — NO Shopify, NO Shivam Group Cross-Promotion Campaigns) -->
+    <section id="projects" class="space-y-5">
+      <div>
+        <h2 class="text-2xl font-extrabold tracking-tight text-forest-900 dark:text-white">Featured Projects</h2>
+        <p class="text-slate-500 dark:text-emerald-200/70 text-sm">Real-world work spanning analytics and operations</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-5">
+        <!-- Card 1: Performance Report -->
+        <article class="bg-white dark:bg-forest-900/50 border border-emerald-900/10 dark:border-emerald-800/60 rounded-3xl p-7 space-y-4 flex flex-col justify-between shadow-sm">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="px-3 py-1 rounded-full text-xs font-bold bg-forest-100 dark:bg-emerald-900 text-forest-800 dark:text-emerald-200">Excel Analytics</span>
+              <span class="text-xs font-medium text-slate-400">2026</span>
+            </div>
+            <h3 class="text-xl font-bold text-forest-900 dark:text-white">Performance Report</h3>
+            <p class="text-sm text-slate-600 dark:text-emerald-100/80 leading-relaxed">
+              Built dynamic performance reporting dashboards in MS Excel using PivotTables, XLOOKUP, VLOOKUP, and interactive slicers to monitor revenue, regional performance, and operational KPIs at a glance.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 pt-2">
+            <span class="text-xs px-2.5 py-1 rounded-lg bg-cream dark:bg-forest-950 border border-emerald-900/10 dark:border-emerald-800 text-forest-800 dark:text-emerald-300 font-semibold">MS Excel</span>
+            <span class="text-xs px-2.5 py-1 rounded-lg bg-cream dark:bg-forest-950 border border-emerald-900/10 dark:border-emerald-800 text-forest-800 dark:text-emerald-300 font-semibold">XLOOKUP</span>
+            <span class="text-xs px-2.5 py-1 rounded-lg bg-cream dark:bg-forest-950 border border-emerald-900/10 dark:border-emerald-800 text-forest-800 dark:text-emerald-300 font-semibold">PivotTables</span>
+          </div>
+        </article>
+
+        <!-- Card 2: Support Team KPI Tracking & Coaching -->
+        <article class="bg-white dark:bg-forest-900/50 border border-emerald-900/10 dark:border-emerald-800/60 rounded-3xl p-7 space-y-4 flex flex-col justify-between shadow-sm">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="px-3 py-1 rounded-full text-xs font-bold bg-forest-100 dark:bg-emerald-900 text-forest-800 dark:text-emerald-200">Operations &amp; Quality</span>
+              <span class="text-xs font-medium text-slate-400">2025 – 2026</span>
+            </div>
+            <h3 class="text-xl font-bold text-forest-900 dark:text-white">Support Team KPI Tracking &amp; Coaching</h3>
+            <p class="text-sm text-slate-600 dark:text-emerald-100/80 leading-relaxed">
+              As Subject Matter Expert (SME), tracked daily agent metrics across CSAT, FRT, ART, and AHT using Salesforce, Workbench, and Helpdesk—helping maintain service targets across live chat and inbound voice queues.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 pt-2">
+            <span class="text-xs px-2.5 py-1 rounded-lg bg-cream dark:bg-forest-950 border border-emerald-900/10 dark:border-emerald-800 text-forest-800 dark:text-emerald-300 font-semibold">Salesforce</span>
+            <span class="text-xs px-2.5 py-1 rounded-lg bg-cream dark:bg-forest-950 border border-emerald-900/10 dark:border-emerald-800 text-forest-800 dark:text-emerald-300 font-semibold">Workbench</span>
+            <span class="text-xs px-2.5 py-1 rounded-lg bg-cream dark:bg-forest-950 border border-emerald-900/10 dark:border-emerald-800 text-forest-800 dark:text-emerald-300 font-semibold">Helpdesk</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. Experience & Education Grid (12-column grid) -->
+    <div class="grid lg:grid-cols-12 gap-8">
+      <!-- Work Experience (8 cols) -->
+      <section id="experience" class="lg:col-span-8 space-y-5">
+        <div>
+          <h2 class="text-2xl font-extrabold tracking-tight text-forest-900 dark:text-white">Work Experience</h2>
+          <p class="text-slate-500 dark:text-emerald-200/70 text-sm">Hands-on roles across support, marketing, and operations</p>
+        </div>
+
+        <div class="space-y-4">
+          <div class="bg-white dark:bg-forest-900/50 border border-emerald-900/10 dark:border-emerald-800/60 rounded-2xl p-6 border-l-4 border-l-forest-700 dark:border-l-emerald-500">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-1">
+              <h3 class="font-bold text-lg text-forest-900 dark:text-white">Digital Marketing Executive — Shivam Group</h3>
+              <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-forest-50 dark:bg-forest-900 text-forest-800 dark:text-emerald-300 w-fit">Oct – Nov 2026</span>
+            </div>
+            <p class="text-xs font-medium text-slate-500 dark:text-emerald-200/70 mb-3">Pratapgarh, Uttar Pradesh</p>
+            <ul class="text-sm text-slate-600 dark:text-emerald-100/80 space-y-1.5 list-disc pl-5">
+              <li>Created offline-to-online cross-promotion campaigns tailored to local customer traffic.</li>
+              <li>Produced social media reels, promotional posters, and print materials using Canva.</li>
+            </ul>
+          </div>
+
+          <div class="bg-white dark:bg-forest-900/50 border border-emerald-900/10 dark:border-emerald-800/60 rounded-2xl p-6 border-l-4 border-l-forest-700 dark:border-l-emerald-500">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-1">
+              <h3 class="font-bold text-lg text-forest-900 dark:text-white">SME &amp; Customer Support Executive — Woodrock Infotech</h3>
+              <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-forest-50 dark:bg-forest-900 text-forest-800 dark:text-emerald-300 w-fit">Ended August 2026</span>
+            </div>
+            <p class="text-xs font-medium text-slate-500 dark:text-emerald-200/70 mb-3">Blended Inbound Voice &amp; Live Chat Process</p>
+            <ul class="text-sm text-slate-600 dark:text-emerald-100/80 space-y-1.5 list-disc pl-5">
+              <li>Promoted from Customer Support Executive to SME after 8 months based on consistent performance.</li>
+              <li>Handled blended inbound calls and live chats using Salesforce, Workbench, and Helpdesk.</li>
+              <li>Maintained daily team targets and reported performance across CSAT, FRT, ART, and AHT.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Education (4 cols) -->
+      <section id="education" class="lg:col-span-4 space-y-5">
+        <div>
+          <h2 class="text-2xl font-extrabold tracking-tight text-forest-900 dark:text-white">Education</h2>
+          <p class="text-slate-500 dark:text-emerald-200/70 text-sm">Academic background</p>
+        </div>
+        <div class="bg-white dark:bg-forest-900/50 border border-emerald-900/10 dark:border-emerald-800/60 rounded-2xl p-6 space-y-3">
+          <span class="inline-block text-xs font-bold px-2.5 py-1 rounded-full bg-forest-100 dark:bg-emerald-900 text-forest-800 dark:text-emerald-200">2021</span>
+          <h3 class="font-bold text-lg text-forest-900 dark:text-white leading-snug">Bachelor of Science (B.Sc.) — Mathematics &amp; Physics</h3>
+          <p class="text-sm text-slate-600 dark:text-emerald-100/80">Allahabad State University</p>
+        </div>
+      </section>
+    </div>
+
+    <!-- 6. Contact CTA Banner (deep forest green) -->
+    <section id="contact" class="bg-forest-900 dark:bg-forest-900 border border-emerald-800 text-white rounded-3xl p-8 sm:p-12 text-center space-y-6 shadow-sm">
+      <div class="max-w-xl mx-auto space-y-2">
+        <h2 class="text-3xl font-extrabold tracking-tight">Let's Work Together</h2>
+        <p class="text-emerald-100/80 text-sm sm:text-base">
+          Available for full-time Remote / WFH roles as well as opportunities in Lucknow and Noida in Operations, Customer Support, Excel Reporting, or Digital Marketing.
+        </p>
+      </div>
+      <div class="flex flex-wrap justify-center gap-4">
+        <a href="mailto:ojhashashank1998@gmail.com" class="px-6 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-forest-950 font-bold text-sm transition shadow-sm">
+          Email: ojhashashank1998@gmail.com
+        </a>
+        <a href="tel:+918303471084" class="px-6 py-3 rounded-xl bg-forest-800 hover:bg-forest-700 border border-emerald-600/50 text-white font-bold text-sm transition">
+          Call: +91 83034 71084
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 7. Footer -->
+  <footer class="border-t border-emerald-900/10 dark:border-emerald-800/40 py-8 text-center text-xs text-slate-500 dark:text-emerald-200/60">
+    © 2026 Shashank Ojha. Built with the Forest Emerald portfolio theme.
+  </footer>
+
+  <!-- Dark Forest Mode Toggle Script -->
+  <script>
+    const btn = document.getElementById('themeToggle');
+    const html = document.documentElement;
+    btn.addEventListener('click', () => {
+      html.classList.toggle('dark');
+      btn.textContent = html.classList.contains('dark') ? '☀️' : '🌙';
+    });
+  </script>
+</body>
+</html>
